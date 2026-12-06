@@ -14,6 +14,9 @@ import os
 # asking for "something good" and keeps skipping it within seconds --
 # the machine has the receipts, and the punchline lands on the human,
 # not the device.
+# Why it lands: the label format promises a safety hazard, but the
+# hazard is the listener's own taste -- "89 times" is the machine's
+# receipt, and "ten seconds" is the verdict on every single request.
 LINE = (
     "WARNING: This speaker has heard you say 'play something good' 89 times, "
     "and your definition of good has yet to survive the first ten seconds."
